@@ -1,2 +1,1 @@
-# FakeMan2
-## Project Vision
+Lorem ipsum dolor sit amet.
