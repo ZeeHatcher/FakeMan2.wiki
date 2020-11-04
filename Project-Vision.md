@@ -1,8 +1,12 @@
 ![Vision Board](images/vision_board.png)
 
 ## Executive Summary
+This project, named FakeMan2, will modify, improve and add on to the previous FakeMan game, which lacked various features. With the completion of this project, the organization will be able to gain recognition and popularity. Since it builds on the previous game, the architecture will be similar to the previous game, with some alterations to improve the mechanics, looks, and gameplay. These improvements include: better graphics, addition of powerups, better map layout, better AI mechanics, difficulty levels and recreation using a modern toolkit for better compatibility. All the resources used in this project is open-source/free, thus no cost or funding is required. The project is expected to be completed within 3 weeks. There are also various risks involved in this project, such as the ongoing pandemic, scheduling issues and going out of scope, for which various contingency plans are set up in order to minimize the impact of these risks. This project will also utilize the Scrum development framework, with sprint meetings occurring every week and scrum meetings occurring frequently.
 
 ## Problem
+The previous version of the FakeMan game was missing various features such as images/animations, and certain aspects were lacking such as the AI mechanics. This project aims to solve those problems by modifying, improving and adding on various features to the game. This will result in an improved FakeMan game, featuring better looks, and more enjoyable gameplay.  
+
+With the creation of this product, the organization will be able to present a better, improved game to the public, which could help increase the popularity of the organization. 
 
 ## Initial architecture
 The architecture that is similar to the previous FakeMan game will be used, as this project will modify, improve and add on to the existing features of the previous game.  
