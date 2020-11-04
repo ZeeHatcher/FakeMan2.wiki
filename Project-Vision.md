@@ -33,4 +33,5 @@ This project will need to be completed within 3 weeks. Each iteration will take 
 ## Risks
 
 ## Software development process
+The development process of this project will follow the agile scrum development approach. The process is divided into three weeks of Sprint activities. A daily scrum meeting will be held at least once every week to allow the team to communicate progress, issues, and the plan for following sprints. 
 
