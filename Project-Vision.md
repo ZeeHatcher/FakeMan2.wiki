@@ -31,6 +31,8 @@ This project will need to be completed within 3 weeks. Each iteration will take 
 ![Gantt Chart](images/gantt.png)
 
 ## Risks
+A list of the critical project risks, mitigation strategies, and contingency plans.
+One of the critical projects risks includes health risks. As of now, one of the team member’s residential area is a red zone. To mitigate this, all members are up to date with updates made by each member so one of the members can continue others work if disaster really happened. Also, there is a possibility where the team could not complete the project within the expected due date. To avoid this, a schedule is set where each team member is required to complete given tasks within a set deadline. Lastly, there is a risk where the game created might go out of scope. To tackle this, meetings with the team as well as the product owners are held intervally to check on each other and ensure that the game is meeting the scope defined.
 
 ## Software development process
 The development process of this project will follow the agile scrum development approach. The process is divided into three weeks of Sprint activities. A daily scrum meeting will be held at least once every week to allow the team to communicate progress, issues, and the plan for following sprints. 
