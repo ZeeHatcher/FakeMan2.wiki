@@ -35,3 +35,4 @@ This project will need to be completed within 3 weeks. Each iteration will take 
 ## Software development process
 The development process of this project will follow the agile scrum development approach. The process is divided into three weeks of Sprint activities. A daily scrum meeting will be held at least once every week to allow the team to communicate progress, issues, and the plan for following sprints. 
 
+A Trello board will be set up to visually keep track of upcoming, ongoing and finished tasks. These tasks will be separated under project backlog, sprint backlog, doing, and product backlog. Tasks will be assigned under one or more members who will be responsible for its completion and updates on the Trello board.
