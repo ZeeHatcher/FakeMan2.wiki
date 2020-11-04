@@ -28,6 +28,7 @@ Since this project is based off of an open-source project and will be made using
 
 ## Release plan
 This project will need to be completed within 3 weeks. Each iteration will take 1 week each, thus there will be 3 iterations to complete the various features promised in this project. The project is expected to be completed by the 26th of November 2020.
+![Gantt Chart](images/gantt.png)
 
 ## Risks
 
