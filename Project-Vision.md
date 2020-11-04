@@ -7,6 +7,14 @@
 ## Initial architecture
 
 ## Scope/initial requirements
+The scope of FakeMan is to imitate the classic PacMan with a twist with added features and updates in C with SplashKit within 3 weeks. Features include:
+PowerUp food
+Different variations of map layout
+Difficulty levels
+Better graphics
+Improved AI mechanics
+
+Major stakeholders of this game includes the product owner, the players and the team which is responsible for developing the game. The goal for the product owner is to create a game that players would enjoy and get to experience the game created. Lastly, the goal for the developers would be to create a program of quality in time.
 
 ## Cost estimation & Funding strategy
 Since this project is based off of an open-source project and will be made using a free framework (SplashKit), there will be no monetary expenses made during the development of this project other than human resources from the team members. As such, there is no need to come up with a funding strategy for the project.
