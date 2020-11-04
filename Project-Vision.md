@@ -14,9 +14,9 @@ The architecture that is similar to the previous FakeMan game will be used, as t
 ![UML Class Diagram](images/class.png)
 
 ## Scope/initial requirements
-The scope of FakeMan is to imitate the classic PacMan with a twist with added features and updates in C with SplashKit within 3 weeks. Features include:
+The scope of FakeMan is to imitate the classic PacMan with a twist with added features and updates using C++ with SplashKit within 3 weeks. Features include:
 * PowerUp food
-* Different variations of map layout
+* Updated map layout
 * Difficulty levels
 * Better graphics
 * Improved AI mechanics
