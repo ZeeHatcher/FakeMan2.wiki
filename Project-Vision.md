@@ -3,6 +3,9 @@
 ## Executive Summary
 
 ## Problem
+The previous version of the FakeMan game was missing various features such as images/animations, and certain aspects were lacking such as the AI mechanics. This project aims to solve those problems by modifying, improving and adding on various features to the game. This will result in an improved FakeMan game, featuring better looks, and more enjoyable gameplay.  
+
+With the creation of this product, the organization will be able to present a better, improved game to the public, which could help increase the popularity of the organization. 
 
 ## Initial architecture
 The architecture that is similar to the previous FakeMan game will be used, as this project will modify, improve and add on to the existing features of the previous game.  
