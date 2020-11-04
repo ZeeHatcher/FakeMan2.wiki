@@ -5,6 +5,8 @@
 ## Problem
 
 ## Initial architecture
+The architecture that is similar to the previous FakeMan game will be used, as this project will modify, improve and add on to the existing features of the previous game.  
+
 ![UML Class Diagram](images/class.png)
 
 ## Scope/initial requirements
