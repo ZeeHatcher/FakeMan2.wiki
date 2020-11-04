@@ -1,10 +1,11 @@
-# **Project Vision:**
+![Vision Board](images/vision_board.png)
 
 ## Executive Summary
 
 ## Problem
 
 ## Initial architecture
+![UML Class Diagram](images/class.png)
 
 ## Scope/initial requirements
 The scope of FakeMan is to imitate the classic PacMan with a twist with added features and updates in C with SplashKit within 3 weeks. Features include:
